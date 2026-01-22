@@ -1,0 +1,6 @@
+- [ ] Fix import path in Back-end/routes/messageRoutes.js to match file name
+- [ ] Add leading slash to 'mark/:id' route in Back-end/routes/messageRoutes.js
+- [ ] Fix import paths in Back-end/controllers/messageConroller.js to match actual file names
+- [ ] Fix typo 'reseverId' to 'receiverId' in Back-end/controllers/messageConroller.js
+- [ ] Add error handling in empty catch block in Back-end/controllers/messageConroller.js
+- [ ] Fix typo 'sult' to 'salt' in Back-end/controllers/userController.js
